@@ -1,0 +1,6 @@
+{
+  "name": "CloudPour",
+  "description": "Barbie-inspired dreamy café & AI-powered beverage ecosystem in PKR with Custom Drink Studio, PourBot Robot Barista, CloudCare Assistant, and Integrated Business Intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
